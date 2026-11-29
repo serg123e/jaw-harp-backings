@@ -1,0 +1,108 @@
+{
+  "config": "v2.json",
+  "startup_to_ready_s": 294.3,
+  "median_generation_s": 29.22,
+  "total_generation_s": 289.9,
+  "runs": [
+    {
+      "n": 1,
+      "style": "Органический пситранс",
+      "bpm": 136,
+      "key_scale": "D minor",
+      "prompt": "organic psytrance, rolling offbeat bassline, punchy kick, shakers and tribal toms, filtered acoustic guitar plucks, warm analog synth stabs, hypnotic and driving, wide festival mix, instrumental, no lead melody",
+      "lyrics": "[Intro - kick and shakers]\n[Build - rolling bass enters]\n[Drop - full groove]\n[Breakdown - toms and filtered plucks only]\n[Drop - full groove]\n[Outro]",
+      "seconds": 30.08,
+      "file": "01-136bpm.wav"
+    },
+    {
+      "n": 2,
+      "style": "Трайбл-техно",
+      "bpm": 126,
+      "key_scale": "D minor",
+      "prompt": "hypnotic tribal techno, deep sub kick, layered hand percussion, djembe and congas, dark bass pulse, sparse dub chord stabs, tight compressed mix, instrumental, no melody",
+      "lyrics": "[Intro - percussion]\n[Groove]\n[Build]\n[Peak - full percussion]\n[Breakdown]\n[Peak]\n[Outro]",
+      "seconds": 29.86,
+      "file": "02-126bpm.wav"
+    },
+    {
+      "n": 3,
+      "style": "Степной электро-фолк",
+      "bpm": 112,
+      "key_scale": "D minor",
+      "prompt": "steppe electronic folk, galloping hand drums, dombra ostinato, upright bass, glitchy electronic beat underneath, dusty warm production, cinematic open landscape, instrumental, no vocals",
+      "lyrics": "[Intro - dombra alone]\n[Verse - drums and bass enter]\n[Chorus - full band]\n[Bridge - beat drops out]\n[Chorus - full band]\n[Outro]",
+      "seconds": 29.73,
+      "file": "03-112bpm.wav"
+    },
+    {
+      "n": 4,
+      "style": "Сибирский этно-рок",
+      "bpm": 117,
+      "key_scale": "D minor",
+      "prompt": "siberian ethno rock, heavy floor toms, distorted bass riff, stomping groove, shamanic frame drum accents, powerful modern production, instrumental, no throat singing, no vocals",
+      "lyrics": "[Intro - frame drum]\n[Verse - stomping groove]\n[Chorus - heavy riff]\n[Verse]\n[Chorus - heavy riff]\n[Outro - frame drum]",
+      "seconds": 30.02,
+      "file": "04-117bpm.wav"
+    },
+    {
+      "n": 5,
+      "style": "Фанк",
+      "bpm": 96,
+      "key_scale": "D minor",
+      "prompt": "1970s soul funk groove, tight live drums with ghost notes, syncopated electric bass, clavinet and wah guitar comping, tambourine, warm tape sound, instrumental, no lead",
+      "lyrics": "[Intro - drums]\n[Verse - bass and clav]\n[Chorus - full band]\n[Verse]\n[Bridge - drums and bass break]\n[Chorus]\n[Outro]",
+      "seconds": 29.74,
+      "file": "05-96bpm.wav"
+    },
+    {
+      "n": 6,
+      "style": "Пустынный блюз",
+      "bpm": 92,
+      "key_scale": "D minor",
+      "prompt": "desert blues, hypnotic circular electric guitar riff, hand claps and calabash percussion, deep loping bass, trance-like repetition, raw live room sound, instrumental, no vocals",
+      "lyrics": "[Intro - guitar riff]\n[Groove - percussion enters]\n[Groove - bass enters]\n[Break - claps only]\n[Groove - full]\n[Outro]",
+      "seconds": 27.6,
+      "file": "06-92bpm.wav"
+    },
+    {
+      "n": 7,
+      "style": "Битбокс-дабстеп",
+      "bpm": 123,
+      "key_scale": "D minor",
+      "prompt": "beatbox style electronic groove, vocal percussion kicks and snares, didgeridoo-like rhythmic bass pulses, half-time wobble bass, minimal and punchy, instrumental, no melody, no singing",
+      "lyrics": "[Intro - beatbox]\n[Build]\n[Drop - wobble bass]\n[Break - beatbox only]\n[Drop - wobble bass]\n[Outro]",
+      "seconds": 27.96,
+      "file": "07-123bpm.wav"
+    },
+    {
+      "n": 8,
+      "style": "Норвежский фолк",
+      "bpm": 108,
+      "key_scale": "D major",
+      "prompt": "nordic folk, driving bodhran and foot stomps, hardanger fiddle chords, nyckelharpa drone-free rhythm, upright bass, bright acoustic production, dance tune feel, instrumental, no lead melody",
+      "lyrics": "[Intro - stomps]\n[Verse - fiddle chords]\n[Chorus - full band]\n[Verse]\n[Chorus - full band]\n[Outro]",
+      "seconds": 28.71,
+      "file": "08-108bpm.wav"
+    },
+    {
+      "n": 9,
+      "style": "Американа/блюграсс",
+      "bpm": 120,
+      "key_scale": "D major",
+      "prompt": "bluegrass americana, boom-chuck mandolin chop, rhythm guitar strumming, walking upright bass, brushed snare, front porch warmth, instrumental, no banjo solo, no lead",
+      "lyrics": "[Intro]\n[Verse]\n[Chorus]\n[Verse]\n[Break - bass and chop only]\n[Chorus]\n[Outro]",
+      "seconds": 28.54,
+      "file": "09-120bpm.wav"
+    },
+    {
+      "n": 10,
+      "style": "Пси-даб",
+      "bpm": 90,
+      "key_scale": "D minor",
+      "prompt": "psychedelic dub, heavy round sub bass, one-drop drums, offbeat organ skank, spring reverb and tape delay throws, spacious but dense groove, instrumental, no melody",
+      "lyrics": "[Intro - delay throws]\n[Riddim]\n[Dub break - drums and bass only]\n[Riddim]\n[Dub break]\n[Outro - echoes]",
+      "seconds": 27.7,
+      "file": "10-90bpm.wav"
+    }
+  ]
+}

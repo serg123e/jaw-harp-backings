@@ -1,0 +1,87 @@
+{
+  "startup_to_ready_s": 267.3,
+  "median_generation_s": 2.99,
+  "total_generation_s": 30.4,
+  "runs": [
+    {
+      "n": 1,
+      "style": "Шаманский бубен",
+      "bpm": 90,
+      "prompt": "shamanic frame drum, deep steady pulse, low C drone, sparse, ritual, instrumental, no melody",
+      "seconds": 3.2,
+      "file": "01-90bpm.wav"
+    },
+    {
+      "n": 2,
+      "style": "Горловое пение-дрон",
+      "bpm": 70,
+      "prompt": "low C drone pad, tibetan singing bowls, overtone texture, slow, meditative, instrumental",
+      "seconds": 3.11,
+      "file": "02-70bpm.wav"
+    },
+    {
+      "n": 3,
+      "style": "Фолк-рок",
+      "bpm": 110,
+      "prompt": "folk rock groove, acoustic guitar strumming C minor, kick and snare, bass on C, instrumental, no lead",
+      "seconds": 2.99,
+      "file": "03-110bpm.wav"
+    },
+    {
+      "n": 4,
+      "style": "Тёмный эмбиент",
+      "bpm": 60,
+      "prompt": "dark ambient, evolving synth pad on C, distant rumble, cinematic, instrumental",
+      "seconds": 3.0,
+      "file": "04-60bpm.wav"
+    },
+    {
+      "n": 5,
+      "style": "Трип-хоп",
+      "bpm": 85,
+      "prompt": "trip hop beat, dusty drums, deep sub bass on C, vinyl crackle, instrumental, no melody",
+      "seconds": 2.98,
+      "file": "05-85bpm.wav"
+    },
+    {
+      "n": 6,
+      "style": "Техно",
+      "bpm": 128,
+      "prompt": "minimal techno, four on the floor kick, rolling bassline in C, hi-hats, instrumental",
+      "seconds": 2.99,
+      "file": "06-128bpm.wav"
+    },
+    {
+      "n": 7,
+      "style": "Степной галоп",
+      "bpm": 140,
+      "prompt": "central asian steppe, galloping rhythm, dombra ostinato on C, hand drums, instrumental",
+      "seconds": 2.99,
+      "file": "07-140bpm.wav"
+    },
+    {
+      "n": 8,
+      "style": "Драм-н-бейс",
+      "bpm": 172,
+      "prompt": "liquid drum and bass, fast breakbeat, warm reese bass on C, instrumental, no vocals",
+      "seconds": 2.99,
+      "file": "08-172bpm.wav"
+    },
+    {
+      "n": 9,
+      "style": "Блюз-шаффл",
+      "bpm": 95,
+      "prompt": "slow blues shuffle in C, brushed drums, walking upright bass, instrumental, no solo",
+      "seconds": 3.17,
+      "file": "09-95bpm.wav"
+    },
+    {
+      "n": 10,
+      "style": "Этно-даб",
+      "bpm": 75,
+      "prompt": "dub reggae, heavy bass on C, offbeat skank, spring reverb, echo, instrumental",
+      "seconds": 2.98,
+      "file": "10-75bpm.wav"
+    }
+  ]
+}
